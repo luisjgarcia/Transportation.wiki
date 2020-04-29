@@ -1,3 +1,5 @@
+This is the helper class I wrote to facilitate the use of Google's GSON to parse useful data from JSON replies.
+
 ```
 /*
  * To change this license header, choose License Headers in Project Properties.
