@@ -1,3 +1,5 @@
+Source code to communicate with MBTA web API and display in a JavaFX GUI interface. Uses Google's GSON and a helper class to assist in parsing useful information from JSON. From project in Fall 2019.
+
 ```
 package crproject;
 
